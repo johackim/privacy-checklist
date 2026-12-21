@@ -116,6 +116,7 @@ Other Resources
 ---
 
 - [Clean up your online presence](https://deseat.me)
+- [F*ck Data Brokers](https://databrokers.dev/) - Free, MIT-licensed local tool that prepares removal requests through your own mailbox; it does not search broker sites or prove deletion. ([source](https://github.com/gary23w/f-ck_data_brokers))
 - [Recommended Privacy Tools](https://www.privacytools.io/)
 - [Opt out of global data surveillance programs like PRISM, XKeyscore and Tempora](https://prism-break.org/en/)
 - [Tips, Tools and How-tos for Safer Online Communications](https://ssd.eff.org/)
