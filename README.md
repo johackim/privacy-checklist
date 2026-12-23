@@ -92,7 +92,7 @@ VPN
 
 - [ ] [Use a vpn solution](https://www.privacytools.io/#vpn)
 - [ ] Disable IPV6 if your VPN no support it - [Check IPV6 leak](http://ipv6leak.com/)
-- [ ] Disable WebRTC in Firefox - [Check WebRTC leak](https://diafygi.github.io/webrtc-ips/)
+- [ ] Disable WebRTC in Firefox - [Check WebRTC leak](https://www.anonymflow.com/en/webrtc-leak-test)
 - [ ] Use a different DNS server than your ISP - [Check DNS leak](https://www.dnsleaktest.com/)
 - [ ] [Disable browser location](https://www.ivpn.net/knowledgebase/150/My-real-location-is-detected-when-connected-to-VPN-How-to-disable-geolocation.html)
 
